@@ -36,7 +36,7 @@ df["Physical Activity Level"] = df["Physical Activity Level"].fillna(df["Physica
 print(df["Physical Activity Level"])   # delete  empty data for particular column
 
 
-df.reset_index(inplace=True) # rest index
+df.reset_index(inplace=True) # rest index all rows
 print(df)
 
 finding_duplicate =df.duplicated() # finding duplicate data
